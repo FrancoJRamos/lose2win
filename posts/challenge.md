@@ -1,3 +1,8 @@
+<nav class="sub-nav" aria-label="Article sub navigation">
+    <button class="nav-link is-active" type="button" data-post="challenge">Challenge</button>
+    <button class="nav-link" type="button" data-post="dmc">Devil May Cry 3 - Challenge</button>
+</nav>
+
 ## Elements of Play
 >Play is the experimentation within the boundaries of constraint, testing limits and discovering what is possible.
 
@@ -12,8 +17,7 @@ Tracy describes the first three(**Objective**, **Conflict** & **Outcome**) as me
 
 ## Challenge Expanded
 
-Add references, links, or a short bibliography here. For example, [a placeholder source](https://example.com)
-can be used to test hyperlink styling.
+<!-- Add references, links, or a short bibliography here. For example, [a placeholder source](https://example.com)
+can be used to test hyperlink styling. -->
 
-Lose to Win as a mentality then is applied and tested as a player stays invested in interacting with the game. Tracy provides an introduction to Mihaly Csikszentmihalyi's work *Flow: The Psychology of Optimal Experience (1990)* and staying invested in your current endevauers as diagramed in Fig 02. The player's intrest and thus willingness to try playing again existing in a sweet spot between challenge and difficulty.   
-
+Lose to Win as a mentality then is applied and tested as a player stays invested in interacting with the game. Tracy provides an introduction to Mihaly Csikszentmihalyi's work *Flow: The Psychology of Optimal Experience (1990)* and staying invested in your current endevauers as diagramed in Fig 02. The player's intrest and thus willingness to try playing again existing in a sweet spot between challenge and difficulty. As long as the player feels the potential of winning and is challenged enough, they will seek out another attempt. Maybe losing, but finding the willingness to try again anyway. 

@@ -10,11 +10,11 @@ In that sense, games are about building a resolve to being okay with not doing t
 
 > A win therefore is built, constructed with a mountain of losses. Each loss or lesson, if internalized, becoming a building brick towards a better outcome. A win feeling good and even better, the bigger the mountain of loss it took to get there. 
 
-## Preliminary observation
+## Play to Learn
 
 <div class="article-aside">
 
 <iframe width="100%" height="397" style="width: 223px; height: 397px;" src="https://www.youtube.com/embed/mfFsrAK9p_4" title="Turn your L’s into lessons 💯 #recommended #motivation #hiphopartist #dababy" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen="allowfullscreen"></iframe>
-<div>And to that end, Losing to Win is a mentality. Thinking bad luck now can save from worst luck down the road, inviting challenge and conflict - Turning every L into a lesson and celebrating one's outcomes and making the decision to keep going.</div>
+<p>And to that end, Losing to Win is a mentality. Thinking bad luck now can save from worst luck down the road, inviting challenge and conflict - Turning every L into a lesson and celebrating one's outcomes and making the decision to keep going.</p>
 </div>
 
